@@ -18,7 +18,7 @@
 
 ## markdown
 
-* [維基百科範例])(markdown1.md)
+* [維基百科範例](markdown1.md)
 
 ```md
 # 一级標題
