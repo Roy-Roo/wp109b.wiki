@@ -80,3 +80,46 @@
 </body>
 </html>
 ```
+
+### Paragraphs
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>This is a paragraph.</p>
+<p>This is another paragraph.</p>
+
+</body>
+</html>
+```
+
+### Links
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>HTML Links</h1>
+<p>HTML links are defined with the a tag:</p>
+
+<a href="https://www.w3schools.com">This is a link</a>
+
+</body>
+</html>
+```
+
+### Images
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>HTML Images</h1>
+<p>HTML images are defined with the img tag:</p>
+
+<img src="w3schools.jpg" alt="W3Schools.com" width="104" height="142">
+
+</body>
+</html>
+```
