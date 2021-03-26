@@ -372,7 +372,7 @@ The number of lines in a paragraph depends on the size of the browser window. If
 </body>
 </html>
 ```
-###The HTML pre Element //放詩(正確範例)
+###The HTML <>+pre Element //放詩(正確範例)
 ```html
 <!DOCTYPE html>
 <html>
@@ -408,7 +408,7 @@ The number of lines in a paragraph depends on the size of the browser window. If
 </html>
 ```
 
-### Background Color //1.整個背景 2.那行字
+### Background Color //1.整個背景變色 2.那行字框變色
 ```html
 <!DOCTYPE html>
 <html>
