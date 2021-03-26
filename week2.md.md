@@ -637,7 +637,7 @@ The number of lines in a paragraph depends on the size of the browser window. If
 </html>
 ```
 
-### The title Attribute /加標記(給額給額外提示用)
+### The title Attribute //加標記(給額給額外提示用)
 ```html
 <!DOCTYPE html>
 <html>
@@ -696,7 +696,7 @@ The number of lines in a paragraph depends on the size of the browser window. If
 </html>
 ```
 
-### Display //<p>中間再多空白都只會給一格 //&nbsp;(一格空白)
+### Display // p中間再多空白都只會給一格 //&nbsp;(一格空白)
 ```html
 <!DOCTYPE html>
 <html>
@@ -830,6 +830,7 @@ The number of lines in a paragraph depends on the size of the browser window. If
 </body>
 </html>
 ```
+
 ```html
 <!DOCTYPE html>
 <html>
