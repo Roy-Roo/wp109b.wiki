@@ -432,3 +432,15 @@ The number of lines in a paragraph depends on the size of the browser window. If
 </body>
 </html>
 ```
+## Text Color
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1 style="color:blue;">This is a heading</h1>
+<p style="color:red;">This is a paragraph.</p>
+
+</body>
+</html>
+```
