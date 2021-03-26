@@ -151,7 +151,7 @@
 ```
 ## Attributes
 
-### The href Attribute
+### The href Attribute //屬性都要加" ",不加很多時候也可以但不建議
 ```html
 <!DOCTYPE html>
 <html>
@@ -212,7 +212,7 @@
 </body>
 </html>
 ```
-### The style Attribute
+### The style Attribute //color:#ff0000(紅色R),color:#00ff00(綠色G),color:#0000ff(藍色B),color:#ffffff(白色),color:#000000(黑色) //16進位
 ```html
 <!DOCTYPE html>
 <html>
@@ -227,7 +227,7 @@
 </html>
 ```
 
-### The title Attribute
+### The title Attribute /加標記(給額給額外提示用)
 ```html
 <!DOCTYPE html>
 <html>
@@ -258,7 +258,7 @@
 </html>
 ```
 
-### Bigger Headings
+### Bigger Headings //可更改字體大小 (px=pixel)
 ```html
 <!DOCTYPE html>
 <html>
@@ -272,7 +272,7 @@
 </html>
 ```
 
-## Paragraphs
+## Paragraphs //段落(會換行)要有開始跟結束
 ```html
 <!DOCTYPE html>
 <html>
@@ -286,7 +286,7 @@
 </html>
 ```
 
-### Display
+### Display //<p>中間再多空白都只會給一格 //&nbsp;(一格空白)
 ```html
 <!DOCTYPE html>
 <html>
@@ -316,7 +316,7 @@ The number of lines in a paragraph depends on the size of the browser window. If
 </html>
 ```
 
-### Horizontal Rules
+### Horizontal Rules //沒有結束的tag最好要加上/,不加也可
 ```html
 <!DOCTYPE html>
 <html>
@@ -324,11 +324,11 @@ The number of lines in a paragraph depends on the size of the browser window. If
 
 <h1>This is heading 1</h1>
 <p>This is some text.</p>
-<hr>
+<hr/>
 
 <h2>This is heading 2</h2>
 <p>This is some other text.</p>
-<hr>
+<hr/>
 
 <h2>This is heading 2</h2>
 <p>This is some other text.</p>
@@ -337,19 +337,19 @@ The number of lines in a paragraph depends on the size of the browser window. If
 </html>
 ```
 
-### Line Breaks
+### Line Breaks //強制換行,最好加上/,不加也可
 ```html
 <!DOCTYPE html>
 <html>
 <body>
 
-<p>This is<br>a paragraph<br>with line breaks.</p>
+<p>This is<br/>a paragraph<br/>with line breaks.</p>
 
 </body>
 </html>
 ```
 
-### Poem Problem
+### Poem Problem //放詩(錯誤示範)
 ```html
 <!DOCTYPE html>
 <html>
@@ -372,4 +372,27 @@ The number of lines in a paragraph depends on the size of the browser window. If
 </body>
 </html>
 ```
+##Solution - The HTML <pre> Element //放詩(正確範例)
+```html
+<!DOCTYPE html>
+<html>
+<body>
+<p>The pre tag preserves both spaces and line breaks:<p>
+
+<pre>
+   My Bonnie lies over the ocean.
+
+   My Bonnie lies over the sea.
+
+   My Bonnie lies over the ocean.
+   
+   Oh, bring back my Bonnie to me.
+</pre>
+
+</body>
+</html>
+```
+
+
+
 
