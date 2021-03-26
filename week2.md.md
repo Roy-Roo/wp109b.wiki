@@ -408,19 +408,26 @@ The number of lines in a paragraph depends on the size of the browser window. If
 </html>
 ```
 
-## Background Color //1.整個背景 2.那行字
-
-## Home
+### Background Color //1.整個背景 2.那行字
 ```html
 <!DOCTYPE html>
 <html>
-<head>
-<title>Page Title</title>
-</head>
+<body style="background-color:powderblue;">
+
+<h1>This is a heading</h1>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+```
+
+```html
+<!DOCTYPE html>
+<html>
 <body>
 
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
+<h1 style="background-color:powderblue;">This is a heading</h1>
+<p style="background-color:tomato;">This is a paragraph.</p>
 
 </body>
 </html>
