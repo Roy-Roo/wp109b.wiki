@@ -372,7 +372,7 @@ The number of lines in a paragraph depends on the size of the browser window. If
 </body>
 </html>
 ```
-###The HTML <pre> Element //放詩(正確範例)
+###The HTML pre Element //放詩(正確範例)
 ```html
 <!DOCTYPE html>
 <html>
