@@ -408,7 +408,7 @@ The number of lines in a paragraph depends on the size of the browser window. If
 </html>
 ```
 
-## Background Color //1.整個背景 2.# 第二週筆記
+## Background Color //1.整個背景 2.
 
 ## Home
 ```html
