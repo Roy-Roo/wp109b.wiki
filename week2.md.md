@@ -286,7 +286,7 @@
 </html>
 ```
 
-### Display //<p>中間再多空白都只會給一格 //&nbsp;(一格空白)
+### Display //<>+p中間再多空白都只會給一格 //&+nbsp;(一格空白)
 ```html
 <!DOCTYPE html>
 <html>
