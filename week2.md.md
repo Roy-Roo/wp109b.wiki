@@ -167,7 +167,7 @@
 </html>
 ```
 
-### The src Attribute
+### The src Attribute //通常不指定圖片大小以防變形
 ```html
 <!DOCTYPE html>
 <html>
@@ -198,7 +198,7 @@
 </html>
 ```
 
-### The alt Attribute
+### The alt Attribute //圖片不見時會顯示後面那行字
 ```html
 <!DOCTYPE html>
 <html>
