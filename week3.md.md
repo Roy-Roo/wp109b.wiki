@@ -22,7 +22,7 @@ p {
 </html>
 ```
 
-#### The CSS class Selector //class可以用很多次
+### The CSS class Selector //class可以用很多次
 ```html
 <!DOCTYPE html>
 <html>
