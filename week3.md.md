@@ -143,7 +143,7 @@ h1 {
 </html>
 ```
 
-### CSS Comments <!--註解,可多行,要包住。//在CSS中不是註解-->
+### CSS Comments //註解,可多行,要包住。//在CSS中不是註解。<+!+-+-    -+-+>為HTML的註解
 ```html
 <!DOCTYPE html>
 <html>
