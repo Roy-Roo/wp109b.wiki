@@ -105,7 +105,7 @@ p {
 </html>
 ```
 
-### Internal CSS /*放在裡面，不會統一套在整個網頁*/
+### Internal CSS //放在裡面，不會統一套在整個網頁
 ```html
 <!DOCTYPE html>
 <html>
@@ -143,4 +143,24 @@ h1 {
 </html>
 ```
 
-###
+### CSS Comments <!--註解,可多行,要包住。//在CSS中不是註解-->
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* This is a single-line comment */
+p {
+  color: red;
+} 
+</style>
+</head>
+<body>
+
+<p>Hello World!</p>
+<p>This paragraph is styled with CSS.</p>
+<p>CSS comments are not shown in the output.</p>
+
+</body>
+</html>
+```
