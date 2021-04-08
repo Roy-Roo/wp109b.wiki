@@ -90,7 +90,7 @@ div ~ p {
 </html>
 ```
 
-### overflow: visible //讓他超出範圍
+### overflow: visible //讓超出範圍的還能看到,沒有卷軸
 ```html
 <!DOCTYPE html>
 <html>
@@ -384,7 +384,7 @@ a.highlight:hover {
 </html>
 ```
 
-### Match the first <p> element //抓第一個p才顯示
+### Match the first <+p+> element //抓第一個p才顯示
 ```html
 <!DOCTYPE html>
 <html>
