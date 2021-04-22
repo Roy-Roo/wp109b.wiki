@@ -113,7 +113,7 @@ function myFunction() {
 </html> 
 ```
 
-### External JavaScript //寫在另外一個檔，再引用進來，可引用多個、  ../
+### External JavaScript //寫在另外一個檔，再引用進來，可引用多個
 ```html
 <!DOCTYPE html>
 <html>
