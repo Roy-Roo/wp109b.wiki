@@ -6,6 +6,18 @@
 ### showtime
 取得目前的日期時間
 
+### alert
+顯示有確定鈕的小視窗
 
+### prompt
+顯示可輸入字串的視窗
+
+### innerText
+只取文字
+
+### innerHTML
+取得文字+標記
+
+###
 
 
