@@ -27,3 +27,5 @@ http:/https:
 ### parse
 把字串轉回物件
 
+### addEventListener
+功能與click類似，但click只能設定觸發一個函數，addEventListener則可設定觸發多個函數
